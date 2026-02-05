@@ -4,6 +4,11 @@
     box-sizing: border-box;
 }
 
+html {
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: 'Roboto', sans-serif;
     background-color: #ffffff;
@@ -11,12 +16,14 @@ body {
     line-height: 1.6;
     overflow-x: hidden;
     padding: 0;
+    width: 100%;
 }
 
 .container {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 20px;
+    overflow-x: hidden;
 }
 
 a {
@@ -37,6 +44,7 @@ img {
     position: relative;
     text-align: center;
     padding: 60px 20px 40px 20px;
+    overflow-x: hidden;
 }
 
 .header::before {
@@ -83,6 +91,7 @@ img {
     animation: techPulse 12s ease-in-out infinite;
     position: relative;
     padding: 60px 20px;
+    overflow-x: hidden;
 } 
 
 .about-team::before {
@@ -139,6 +148,7 @@ img {
     position: relative;
     padding: 60px 20px;
     text-align: center;
+    overflow-x: hidden;
 }
 
 .team::before {
@@ -267,6 +277,7 @@ img {
     animation: techPulse 14s ease-in-out infinite;
     position: relative;
     padding: 60px 20px;
+    overflow-x: hidden;
 }
 
 .about::before {
@@ -446,6 +457,7 @@ img {
     animation: techPulse 13s ease-in-out infinite;
     position: relative;
     padding: 60px 20px;
+    overflow-x: hidden;
 }
 
 .program::before {
@@ -564,6 +576,7 @@ img {
     margin: 0 auto;
     position: relative;
     z-index: 2;
+    overflow-x: hidden;
 }
 
 .engeneer__inner {
@@ -762,6 +775,7 @@ img {
     position: relative;
     min-height: 100vh;
     padding: 80px 20px;
+    overflow-x: hidden;
 }
 
 .main-section::before {
@@ -785,7 +799,7 @@ img {
     position: relative;
     width: 100%;
     background: linear-gradient(135deg, #0f0f1e 0%, #1a1a2e 50%, #16213e 100%);
-    overflow: hidden;
+    overflow-x: hidden;
     padding: 60px 0 30px;
 }
 
@@ -1150,10 +1164,6 @@ img {
     50% {
         box-shadow: 0 0 40px rgba(0, 245, 255, 0.6);
     }
-}
-
-html {
-    scroll-behavior: smooth;
 }
 
 ::-webkit-scrollbar {
